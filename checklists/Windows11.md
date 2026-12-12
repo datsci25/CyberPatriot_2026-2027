@@ -1,4 +1,4 @@
-# Windows 10 / 11 checklist
+# Windows 10 / 11 checklist 
 
 **How to use this page**
 - Work **top to bottom**.
