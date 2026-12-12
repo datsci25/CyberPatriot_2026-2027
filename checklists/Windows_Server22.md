@@ -1,4 +1,5 @@
 # Windows Server checklist (2022)
+Tried 12/11/26
 
 Most of the [Windows 11 checklist](Windows11.md) also applies to servers. This page covers **what's different** and the **server roles** (Active Directory, DNS, IIS, FTP, file shares) that make servers harder.
 
